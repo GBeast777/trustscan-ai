@@ -1,0 +1,7 @@
+{
+  "name": "TrustScan AI",
+  "description": "AI-powered fake review detection and sentiment analysis for e-commerce products.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
